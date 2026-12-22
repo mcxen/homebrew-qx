@@ -1,6 +1,6 @@
 cask "qx" do
-  version "0.6.120"
-  sha256 arm: "341f601998a1a5cc836997eb1f22c6e23a4635115f72922b1c760ff750875157"
+  version "0.6.121"
+  sha256 arm: "41406cc07c80edccb563daf35ace9b5f2581de9427d88800292b6807055a4b53"
 
   url "https://github.com/mcxen/qx/releases/download/v#{version}/qx_v#{version}_aarch64-apple-darwin.app.zip"
   name "Qx"
